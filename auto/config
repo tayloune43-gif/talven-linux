@@ -15,4 +15,5 @@ lb config noauto \
   --iso-volume "TALVEN_1" \
   --linux-flavours amd64 \
   --linux-packages none \
+  --initsystem systemd \
   "${@}"
