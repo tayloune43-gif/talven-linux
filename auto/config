@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+lb config noauto \
+  --mode debian \
+  --distribution trixie \
+  --architectures amd64 \
+  --binary-images iso-hybrid \
+  --bootloaders grub-efi grub-pc \
+  --debian-installer none \
+  --archive-areas "main contrib non-free-firmware" \
+  --apt-recommends true \
+  --iso-application "Talven Linux" \
+  --iso-publisher "Talven Linux Project" \
+  --iso-volume "TALVEN_1" \
+  --linux-flavours amd64 \
+  "${@}"
