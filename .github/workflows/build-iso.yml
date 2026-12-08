@@ -35,38 +35,3 @@ jobs:
           path: '*.iso'
           if-no-files-found: error
           retention-days: 14
-name: Build ISO
-
-on:
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'auto/**'
-      - 'config/**'
-      - '.github/workflows/build-iso.yml'
-
-permissions:
-  contents: read
-
-jobs:
-  build:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 90
-    steps:
-      - uses: actions/checkout@v4
-      - name: Install live-build
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y live-build
-      - name: Configure image
-        run: sudo lb config
-      - name: Build hybrid ISO
-        run: sudo lb build
-      - name: Upload ISO
-        uses: actions/upload-artifact@v4
-        with:
-          name: talven-linux-amd64-iso
-          path: '*.iso'
-          if-no-files-found: error
-          retention-days: 14
