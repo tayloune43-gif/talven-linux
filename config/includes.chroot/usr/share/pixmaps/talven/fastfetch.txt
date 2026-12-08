@@ -1,0 +1,5 @@
+${c1}        /\        ${c2}TALVEN
+${c1}       /  \       ${c2}Linux
+${c1}      / /\ \      ${c3}Simple base.
+${c1}     / ____ \     ${c3}Your system.
+${c1}    /_/    \_\
