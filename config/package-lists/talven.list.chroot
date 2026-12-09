@@ -11,6 +11,7 @@ network-manager-gnome
 firefox-esr
 fastfetch
 calamares
+calamares-settings-debian
 sudo
 vim-tiny
 git
