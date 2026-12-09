@@ -6,12 +6,14 @@ lb config noauto \
   --distribution trixie \
   --architectures amd64 \
   --binary-images iso-hybrid \
+  --debian-installer live \
   --archive-areas "main contrib non-free-firmware" \
   --apt-recommends true \
   --security false \
-  --iso-application "Talven Linux" \
+  --iso-application "Talven Linux Beta 1" \
   --iso-publisher "Talven Linux Project" \
-  --iso-volume "TALVEN_1" \
+  --iso-volume "TALVEN_BETA1" \
+  --image-name "talven-linux-beta1" \
   --linux-flavours amd64 \
   --initsystem systemd \
   "${@}"
