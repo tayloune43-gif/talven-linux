@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talven Linux — Debian 13, XFCE et ISO live pour PC x86_64</title>
+  <meta name="description" content="Découvrez Talven Linux, une distribution Linux expérimentale basée sur Debian 13 avec bureau XFCE, ISO live x86_64, Calamares et installateur Debian.">
+  <meta name="keywords" content="Talven Linux, distribution Linux, Debian 13, Debian Trixie, XFCE, ISO live, Calamares, Linux x86_64">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://tayloune43-gif.github.io/talven-linux/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Talven Linux — Debian 13 et XFCE">
+  <meta property="og:description" content="Une distribution Linux expérimentale basée sur Debian 13, avec session live XFCE et installateurs Calamares et Debian.">
+  <meta property="og:url" content="https://tayloune43-gif.github.io/talven-linux/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/tayloune43-gif/talven-linux/main/config/includes.chroot/usr/share/pixmaps/talven/wallpaper.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#101521">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Talven Linux",
+    "alternateName": "Talven Linux Beta 1",
+    "applicationCategory": "OperatingSystem",
+    "operatingSystem": "Linux",
+    "softwareVersion": "0.1.0-beta.1",
+    "description": "Distribution Linux expérimentale basée sur Debian 13 Trixie, avec bureau XFCE, ISO live x86_64, Calamares et installateur Debian en mode live. Construite à partir de paquets précompilés; ce n'est pas Linux From Scratch.",
+    "inLanguage": ["fr", "en"],
+    "license": "https://github.com/tayloune43-gif/talven-linux/blob/main/LICENSE",
+    "codeRepository": "https://github.com/tayloune43-gif/talven-linux",
+    "downloadUrl": "https://github.com/tayloune43-gif/talven-linux/releases/tag/v0.1.0-beta.1",
+    "releaseNotes": "https://github.com/tayloune43-gif/talven-linux/releases/tag/v0.1.0-beta.1"
+  }
+  </script>
+  <style>
+    :root{color-scheme:dark;--bg:#101521;--panel:#171f31;--ink:#f2f6ff;--muted:#b7c3dc;--teal:#51e0c2;--blue:#849cff;--line:#ffffff1a}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 82% 10%,#344b7950,transparent 35%),var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:var(--teal);text-underline-offset:4px} a:hover{color:#b4fff0} .wrap{width:min(1080px,92vw);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line)} .nav{display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:800;letter-spacing:.08em;color:var(--ink);text-decoration:none}.navlinks{display:flex;gap:22px;flex-wrap:wrap}
+    .hero{padding:72px 0 58px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:38px}.eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid #51e0c266;border-radius:99px;color:var(--teal);padding:5px 13px;font-size:.86rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0}.lead{font-size:1.16rem;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0}.button{display:inline-block;padding:12px 19px;border-radius:12px;text-decoration:none;font-weight:750;background:linear-gradient(120deg,var(--teal),#7f98ff);color:#101521}.button:hover{color:#101521;filter:brightness(1.09)}.button.secondary{color:var(--ink);background:#ffffff0b;border:1px solid var(--line)}
+    .heroart{width:100%;border-radius:24px;border:1px solid var(--line);box-shadow:0 28px 90px #0007}.facts{display:flex;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}.facts span{border:1px solid var(--line);border-radius:99px;padding:5px 11px}
+    section{padding:38px 0} h2{font-size:clamp(1.65rem,3vw,2.25rem);letter-spacing:-.03em;margin:0 0 17px} h3{margin:0 0 8px} p{margin:0 0 14px}.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:21px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#ffffff0c,#ffffff04)}.card p{color:var(--muted);margin:0}.download{border:1px solid #51e0c255;background:linear-gradient(115deg,#51e0c218,#7188ff14);padding:22px;border-radius:18px}.notice{font-size:.92rem;color:var(--muted);margin-top:12px}.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq article{padding:18px;border-bottom:1px solid var(--line)}
+    footer{margin-top:35px;padding:28px 0 42px;border-top:1px solid var(--line);color:var(--muted)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.grid,.faq{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.heroart{max-width:620px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#top">TALVEN LINUX</a><nav class="navlinks" aria-label="Navigation principale"><a href="#beta">Télécharger</a><a href="#features">Fonctions</a><a href="#about">À propos</a><a href="https://github.com/tayloune43-gif/talven-linux">Code source</a></nav></div></header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div><span class="eyebrow">Bêta publique · 0.1.0</span><h1 id="title">Talven Linux</h1><p class="lead"><strong>Une distribution Linux expérimentale basée sur Debian 13.</strong> Elle réunit XFCE, une session live et des installateurs graphiques et Debian dans une ISO x86_64 personnalisée.</p><div class="actions"><a class="button" href="https://github.com/tayloune43-gif/talven-linux/releases/tag/v0.1.0-beta.1">Découvrir la bêta 1</a><a class="button secondary" href="https://github.com/tayloune43-gif/talven-linux">Voir le projet sur GitHub</a></div><div class="facts"><span>Debian 13 Trixie</span><span>XFCE</span><span>x86_64</span><span>Paquets précompilés</span></div></div>
+      <img class="heroart" src="https://raw.githubusercontent.com/tayloune43-gif/talven-linux/main/config/includes.chroot/usr/share/pixmaps/talven/wallpaper.svg" alt="Fond d’écran Talven Linux : logo triangulaire turquoise et bleu sur fond sombre">
+    </section>
+    <section id="beta"><div class="download"><h2>Télécharger Talven Linux Beta 1</h2><p>Le build de l’image a réussi. La page de Release explique le contenu et donne accès à l’artefact ISO.</p><div class="actions"><a class="button" href="https://github.com/tayloune43-gif/talven-linux/releases/tag/v0.1.0-beta.1">Ouvrir la Release Beta 1</a><a class="button secondary" href="https://github.com/tayloune43-gif/talven-linux/actions/runs/48348584681/artifacts/16307842087">Télécharger l’archive ISO</a></div><p class="notice">Le lien direct est un artefact GitHub Actions temporaire, disponible jusqu’au 23 décembre 2026. Essaie l’ISO en machine virtuelle avant toute installation : le disque choisi par l’installateur peut être effacé.</p></div></section>
+    <section id="features"><h2>Un bureau live, une base personnalisée</h2><div class="grid"><article class="card"><h3>XFCE et session live</h3><p>Découvre le bureau Talven depuis une clé USB ou une machine virtuelle avant de décider de l’installer.</p></article><article class="card"><h3>Deux outils d’installation</h3><p>La bêta inclut Calamares avec les réglages Debian et l’installateur Debian en mode live.</p></article><article class="card"><h3>Identité Talven</h3><p>Logo, fond d’écran configuré et logo ASCII pour Fastfetch sont intégrés à l’image.</p></article></div></section>
+    <section id="about"><h2>Qu’est-ce que Talven Linux ?</h2><p>Talven Linux est un projet de distribution Linux expérimentale pour ordinateurs x86_64. Sa première bêta assemble Debian 13 Trixie, le bureau XFCE et des paquets binaires précompilés à l’aide de live-build. L’installation ne compile pas le système sur l’ordinateur.</p><p><strong>Talven n’est pas Linux From Scratch (LFS).</strong> LFS construit un système à partir du code source; Talven personnalise une base Debian pour proposer une ISO live plus simple à essayer.</p><p class="muted">La bêta n’a pas encore été validée sur une large gamme de PC. Le fonctionnement du Wi-Fi, des cartes graphiques et des parcours d’installation peut varier. Les pilotes propriétaires NVIDIA ne sont pas inclus.</p></section>
+    <section><h2>Questions fréquentes</h2><div class="faq"><article><h3>Talven est-elle basée sur LFS ?</h3><p class="muted">Non. Talven est basée sur Debian 13 et utilise des paquets précompilés; ce n’est pas une construction LFS.</p></article><article><h3>Talven a-t-elle un assistant comme Archinstall ?</h3><p class="muted">Pas encore. Cette bêta fournit Calamares et l’installateur Debian; l’assistant de sélection personnalisé reste une idée pour une prochaine version.</p></article><article><h3>Quels ordinateurs sont visés ?</h3><p class="muted">Les PC x86_64 (amd64). La compatibilité de chaque appareil n’est pas garantie; commence par une machine virtuelle.</p></article><article><h3>La bêta est-elle prête pour un usage quotidien ?</h3><p class="muted">Non. Les installateurs et le matériel réel doivent encore être testés.</p></article></div></section>
+    <section><h2>Sources et avancement</h2><p><a href="https://github.com/tayloune43-gif/talven-linux">Dépôt public GitHub</a> · <a href="https://github.com/tayloune43-gif/talven-linux/releases">Versions</a> · <a href="https://github.com/tayloune43-gif/talven-linux/actions/workflows/build-iso.yml">Historique des builds</a> · <a href="https://github.com/tayloune43-gif/talven-linux/issues">Questions et signalements</a>.</p></section>
+  </main>
+  <footer><div class="wrap">Talven Linux est un projet bêta communautaire. Debian, XFCE, Calamares et les autres composants conservent leurs licences respectives. <a href="https://github.com/tayloune43-gif/talven-linux/blob/main/LICENSE">Licence des fichiers Talven</a>.</div></footer>
+</body>
+</html>
