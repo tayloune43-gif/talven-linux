@@ -1,0 +1,9 @@
+# Fichiers temporaires générés par live-build
+/binary/
+/chroot/
+/cache/
+/*.iso
+/*.hybrid.iso
+/*.buildlog
+/*.manifest
+/live-build.log
