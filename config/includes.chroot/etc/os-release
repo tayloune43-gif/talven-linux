@@ -1,0 +1,10 @@
+NAME="Talven Linux"
+PRETTY_NAME="Talven Linux Beta 1"
+ID=talven
+ID_LIKE=debian
+VERSION="Beta 1"
+VERSION_ID="0.1"
+VERSION_CODENAME=trixie
+BUILD_ID=beta1
+HOME_URL="https://github.com/tayloune43-gif/talven-linux"
+BUG_REPORT_URL="https://github.com/tayloune43-gif/talven-linux/issues"
